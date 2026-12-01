@@ -1,6 +1,6 @@
 {
   "name": "inverted-index",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Inverted index linking tokens to the documents and positions where they appear.",
   "type": "module",
   "main": "src/index.js",
